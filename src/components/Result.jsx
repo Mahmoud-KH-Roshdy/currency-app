@@ -1,5 +1,5 @@
 import { useCurrency } from "../Context/CurrencyContext";
-import Loading from "./loading";
+import Loading from "./Loading";
 import ErrorDisplay from "./ErrorDisplay";
 function Result({ data, isLoading }) {
     const { amount, fromcur, toCur } = useCurrency()
