@@ -1,9 +1,9 @@
-import {  QueryClient, QueryClientProvider } from "@tanstack/react-query"
-import Box from "./components/box"
-import ToasterStyling from "./components/ToasterStyling"
-import { ReactQueryDevtools } from "@tanstack/react-query-devtools"
-import CurrencyProvider from "./Context/CurrencyContext"
-import Footer from "./components/Footer"
+import {  QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import Box from "./components/box";
+import ToasterStyling from "./components/ToasterStyling";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
+import CurrencyProvider from "./Context/CurrencyContext";
+import Footer from "./components/Footer";
 
 
 function App() {

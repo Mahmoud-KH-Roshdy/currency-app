@@ -2,8 +2,7 @@ import { useEffect } from "react"
 import { useQuery } from "@tanstack/react-query";
 import fetchData from "../service/fetchCurreny";
 import toast from "react-hot-toast";
-import Result from "./Result"
-import Footer from "./Footer"
+import Result from "./Result";
 import BoxHeader from "./BoxHeader";
 import { useCurrency } from "../Context/CurrencyContext";
 import FromCurrency from "./FromCurrency";
@@ -29,7 +28,7 @@ function Box() {
         }
     }, [fromcur, toCur, refetch, show]);
     return (
-            <main className="text-[#DFDFDF] flex items-center justify-center  bg-[#121212] p-4 flex-grow">
+            <main className="text-[#DFDFDF] flex items-center justify-center  bg-[#121212] p-4 grow">
                 <div className="box shadow-lg shadow-neutral-800 w-full max-w-xs md:max-w-md bg-[#1E1E1E] p-6 rounded-xl">
                     <BoxHeader />
                     <section className="flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">
