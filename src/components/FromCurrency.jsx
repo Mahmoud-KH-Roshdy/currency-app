@@ -20,9 +20,3 @@ function FromCurrency() {
 }
 
 export default FromCurrency;
-
-
-//   <option value="EGP">EGP</option>
-//     <option value="SAR">SAR</option>
-//     <option value="USD">USD</option>
-//     <option value="EUR">EUR</option>

@@ -1,6 +1,7 @@
 import { useCurrency } from "../Context/CurrencyContext";
 import Loading from "./Loading";
 import ErrorDisplay from "./ErrorDisplay";
+import easyToReadNumber from "../service/easyToReadNumber"
 function Result({ data, isLoading }) {
     const { amount, fromcur, toCur } = useCurrency()
     const convert = amount * data;
@@ -11,7 +12,7 @@ function Result({ data, isLoading }) {
         return <Loading />
     }
     return (
-        <p className="bg-[#C38FFF] hover:bg-[#B57EFF] text-black font-medium py-3 px-6 rounded-md transition-colors duration-200 w-full sm:w-auto cursor-pointer flex place-content-center mt-4 ">  {amount} {fromcur} =  {convert.toFixed(2)} {toCur} </p>
+        <p className="bg-[#C38FFF] hover:bg-[#B57EFF] text-black font-medium py-3 px-6 rounded-md transition-colors duration-200 w-full sm:w-auto cursor-pointer flex place-content-center mt-4 ">  {easyToReadNumber(amount)} {fromcur} =  {easyToReadNumber(convert.toFixed(1))} {toCur} </p>
     )
 }
 
