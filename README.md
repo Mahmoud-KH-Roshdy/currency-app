@@ -1,12 +1,12 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<h1> Currency-app </h1>
+<p>This app was developed to help you convert your money  from any currency to any other currency 
+<a href="https://currency-app-pink-seven.vercel.app/">Try it now </a>
+ </p>
+<p>The tech used in it's</p>
+<ul>
+    <li>React</li>
+    <li>React Query</li>
+    <li>Context API</li>
+    <li>More and More Hooks and featurs </li>
+</ul>
+<p>
