@@ -7,8 +7,9 @@ import BoxHeader from "./BoxHeader";
 import { useCurrency } from "../Context/CurrencyContext";
 import FromCurrency from "./FromCurrency";
 import ToCurrency from "./ToCurrency";
+import SwapButton from "./SwapButton";
 function Box() {
-    const { amount, fromcur,  toCur, show, setShow } = useCurrency()
+    const { amount, fromcur,  toCur, show, setShow , t } = useCurrency();
     const { data, isLoading, error, refetch } = useQuery({
         queryKey: ['currency'],
         queryFn: () => (fetchData(fromcur, toCur, amount)),
@@ -17,9 +18,10 @@ function Box() {
     )
     useEffect(() => {
         if (error) {
+            console.error(error.cause);
             toast.error(error.message);
         } else if (data) {
-            toast.success("Converted Successfully!");
+            toast.success(t("sucessConvert"));
         }
     }, [data, error]);
     useEffect(() => {
@@ -32,11 +34,14 @@ function Box() {
                 <div className="box shadow-lg shadow-neutral-800 w-full max-w-xs md:max-w-md bg-[#1E1E1E] p-6 rounded-xl">
                     <BoxHeader />
                     <section className="flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">
-                        <FromCurrency />
+                        <div className="flex justify-center gap-2 items-center flex-col sm:flex-row ">
+                                <FromCurrency  />
+                        <SwapButton/>
                         <ToCurrency />
+                        </div>
                     </section>
                     <div className="flex place-content-center">
-                        <button className=" bg-[#FF4D4D] text-white py-3 px-6 rounded-md transition-colors duration-200 w-[100%] sm:w-auto cursor-pointer flex place-content-center" onClick={() => (refetch(), setShow(true))}>Convert</button>
+                        <button className=" bg-[#F43F5E] hover:bg-[#E11D48] text-white py-3 px-6 rounded-md transition-colors duration-200 w-full sm:w-auto cursor-pointer flex place-content-center" onClick={() => (refetch(), setShow(true))}>{t("convert")}</button>
                     </div>
                     {error ? "" : show ? <Result data={data} isLoading={isLoading} error={error} /> : null}
                 </div>

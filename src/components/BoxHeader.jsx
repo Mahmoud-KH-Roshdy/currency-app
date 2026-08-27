@@ -1,10 +1,10 @@
 import { useCurrency } from "../Context/CurrencyContext"
 
 function BoxHeader() {
-    const {amount,setAmount} = useCurrency();
+    const {amount,setAmount,t} = useCurrency();
     return (
                     <header className="flex flex-col mb-6">
-                        <span className="text-sm font-medium mb-1">Enter amount</span>
+                        <span className="text-sm font-medium mb-1">{t("enterAmount")}</span>
                         <input
                             type="number" 
                             min={0}

@@ -1,4 +1,5 @@
 import { createContext, useContext, useState } from "react"
+import translations from "../service/translations";
 
 
 
@@ -10,9 +11,11 @@ function CurrencyProvider({ children }) {
     let [toCur, setToCur] = useState("EGP");
     const [show, setShow] = useState(false);
     const [convert, setConvert] = useState(0);
+    const [lang,setLang] = useState("ar");
+    const t = (key) => translations[lang][key];
     return (
         <currenyContext.Provider
-            value={{ amount, setAmount, fromcur, setFromCur, toCur, setToCur, show, setShow, convert ,setConvert }}
+            value={{ amount, setAmount, fromcur, setFromCur, toCur, setToCur, show, setShow, convert ,setConvert,lang,setLang,t }}
         >
             {children}
         </currenyContext.Provider>

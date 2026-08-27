@@ -1,6 +1,4 @@
-
-
-const apiKey = import.meta.env.VITE_API_KEY;
+const apiKey = import.meta.env.VITE_API_KEY ;
 async function fetchData(fromcur, toCur, amount) {
     if (amount <= 0 || isNaN(amount)) {
         throw new Error("Please enter Value above 0");
